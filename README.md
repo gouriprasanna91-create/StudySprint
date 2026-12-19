@@ -63,3 +63,24 @@ Live Website
 Project Purpose
 
 The purpose of StudySprint is to make study planning easier, encourage consistency, and help students monitor their learning progress.
+Screenshots
+
+1. StudySprint Dashboard
+
+"Desktop Dashboard" (final%20desktop%20dashboard.png)
+
+2. Subject Distribution
+
+"Subject Distribution" (final%20subject%20distribution.png)
+
+3. Study Charts
+
+"Final Charts" (final%20charts.png)
+
+4. Smart Alerts
+
+"Smart Alerts" (final%20smart%20alerts.png)
+
+5. Recent Study Sessions
+
+"Recent Sessions" (final%20recent%20sessions.png)
