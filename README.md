@@ -65,22 +65,17 @@ Project Purpose
 The purpose of StudySprint is to make study planning easier, encourage consistency, and help students monitor their learning progress.
 Screenshots
 
-1. StudySprint Dashboard
+### 1. StudySprint Dashboard
+![Desktop Dashboard](https://github.com/gouriprasanna91-create/StudySprint/blob/main/final%20desktop%20dashboard.png?raw=true)
 
-"Desktop Dashboard" (final%20desktop%20dashboard.png)
+### 2. Subject Distribution
+![Subject Distribution](https://github.com/gouriprasanna91-create/StudySprint/blob/main/final%20subject%20distribution.png?raw=true)
 
-2. Subject Distribution
+### 3. Study Charts
+![Study Charts](https://github.com/gouriprasanna91-create/StudySprint/blob/main/final%20charts.png?raw=true)
 
-"Subject Distribution" (final%20subject%20distribution.png)
+### 4. Smart Alerts
+![Smart Alerts](https://github.com/gouriprasanna91-create/StudySprint/blob/main/final%20smart%20alerts.png?raw=true)
 
-3. Study Charts
-
-"Final Charts" (final%20charts.png)
-
-4. Smart Alerts
-
-"Smart Alerts" (final%20smart%20alerts.png)
-
-5. Recent Study Sessions
-
-"Recent Sessions" (final%20recent%20sessions.png)
+### 5. Recent Study Sessions
+![Recent Sessions](https://github.com/gouriprasanna91-create/StudySprint/blob/main/final%20recent%20sessions.png?raw=true)
