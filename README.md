@@ -1,3 +1,4 @@
+
 StudySprint – Smart Study Planner
 
 About the Project
@@ -23,7 +24,37 @@ Technologies Used
 - TypeScript
 - Vite
 - HTML and CSS
+- Tailwind CSS
 - Browser Local Storage
+
+Libraries and Dependencies
+
+- @google/genai
+- @tailwindcss/vite
+- @vitejs/plugin-react
+- lucide-react
+- react-dom
+- vite
+- express
+- dotenv
+
+Development Dependencies
+
+- @types/node
+- @types/react
+- @types/react-dom
+- autoprefixer
+- esbuild
+- tailwindcss
+- tsx
+- typescript
+- @types/express
+
+Development and Deployment Tools
+
+- Google AI Studio – Website development
+- GitHub – Source code management and repository hosting
+- Netlify – Website deployment and hosting
 
 Live Website
 
